@@ -1,0 +1,53 @@
+name: days_counter
+description: "Track days to and from any date. Offline, ad-free, private."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.2
+
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Date Handling
+  intl: ^0.20.1
+
+  # Unique ID Generation
+  uuid: ^4.5.1
+
+  # File Picker for backup/restore
+  file_picker: ^8.1.7
+
+  # Path Provider
+  path_provider: ^2.1.5
+
+  # Share functionality
+  share_plus: ^10.1.4
+
+  # URL Launcher for rate app
+  url_launcher: ^6.3.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # Hive code generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
